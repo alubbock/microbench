@@ -2,6 +2,12 @@
 
 All notable changes to microbench are documented here.
 
+## [Unreleased]
+
+### Enhancements
+
+- Add Python 3.15 support.
+
 ## [2.1.0] - 2026-04-26
 
 ### New features
