@@ -59,7 +59,7 @@ is active out of the box.
 
 ## Installation
 
-Requires Python 3.10+. No mandatory dependencies outside the standard library.
+Tested on Python 3.11+. No mandatory dependencies outside the standard library.
 
 ```
 pip install microbench

@@ -70,7 +70,7 @@ Both modes produce JSONL records like this:
 
 ## Installation
 
-Requires Python 3.10+.
+Tested on Python 3.11+.
 
 ```
 pip install microbench
